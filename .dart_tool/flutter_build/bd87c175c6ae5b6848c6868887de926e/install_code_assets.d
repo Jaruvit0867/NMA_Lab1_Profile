@@ -1,0 +1,1 @@
+ /Users/nn0t/Documents/GitHub/NMA_Lab1_Profile/.dart_tool/flutter_build/bd87c175c6ae5b6848c6868887de926e/native_assets.json: 

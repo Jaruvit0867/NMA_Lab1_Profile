@@ -1,3 +1,5 @@
+<img src="assets/images/screenshot.png" width="300">
+
 # flutter_application_1
 
 A new Flutter project.
